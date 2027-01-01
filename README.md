@@ -1,10 +1,13 @@
 # Ara-MathSky
 
+**English** | [简体中文](README_zh_CN.md)
+
 **Made by Laevatain**
 
-**Version: v2.5 (codename 衡)**
+**Version: 1.0.0 (codename 衡)**
 
-> Codename policy: a codename changes only on a MAJOR bump (x.0.0). All 2.x.y releases share the codename 衡.
+> Versioning: SemVer 2.0.0 (MAJOR.MINOR.PATCH) starting from 1.0.0.
+> Codename policy: a codename changes only on a MAJOR bump (x.0.0). The 1.0.0 line keeps the codename 衡.
 **Stack: C11 / C compiler / libm / libmpfr / libgmp**
 
 Ara-MathSky (AMS for short) is a small symbolic math system written in C.
@@ -716,6 +719,10 @@ v2.4          repeated-pole partial fractions,
               hyperbolic substitution,
               negative-denominator rational fix,
               integration complexity caps   ✅
+1.0.0         SemVer starts here; simplify
+              wired into dispatch table;
+              limit 1^inf NULL-deref fix
+              ((1+1/x)^x -> e)            ✅
 ```
 
 ---
