@@ -1,3 +1,12 @@
+## [1.0.1] - 2027-01-02 —— 代号 衡
+
+内部清理版本，无对外行为变更。
+
+- 移除 `tends_to_zero` 中只写不读的死变量 `consts`。
+- 移除未被调用的静态函数 `tends_to_zero` / `tends_to_inf`（1^∞ 重构后已被取代）。
+- Makefile：修正编译规则中 `-o` 前缺失的空格。
+- tests/run_tests.sh：`set -u` 下为 `--version` 取值加兜底；版本断言改为匹配 1.0.x。
+
 # 更新日志
 
 本文件记录 Ara-MathSky 的所有重要改动。

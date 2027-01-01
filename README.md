@@ -4,7 +4,7 @@
 
 **Made by Laevatain**
 
-**Version: 1.0.0 (codename 衡)**
+**Version: 1.0.1 (codename 衡)**
 
 > Versioning: SemVer 2.0.0 (MAJOR.MINOR.PATCH) starting from 1.0.0.
 > Codename policy: a codename changes only on a MAJOR bump (x.0.0). The 1.0.0 line keeps the codename 衡.

@@ -1,3 +1,12 @@
+## [1.0.1] - 2027-01-02 — codename 衡
+
+Internal cleanup release. No user-facing behavior change.
+
+- Remove dead variable `consts` in `tends_to_zero` (set-but-not-used).
+- Remove unused static functions `tends_to_zero` / `tends_to_inf` (superseded during 1^infinity refactor).
+- Makefile: fix missing space before `-o` in compile rules.
+- tests/run_tests.sh: guard `--version` capture under `set -u`; version assertion now matches 1.0.x.
+
 # Changelog
 
 All notable changes to Ara-MathSky are documented in this file.

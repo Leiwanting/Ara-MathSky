@@ -262,9 +262,10 @@ fi
 
 
 # ---------------------------------------------------------------- 命令行选项
-ver="$(run_bin --version 2>&1 || true)"  # 1.0.0 起走 SemVer
-ver="${ver:-}"  # set -u 兜底：取不到也不断言崩脚本
-if printf '%s' "$ver" | grep -qF '1.0.0'; then
+ver="$(run_bin --version 2>&1 || true)"   # set -u 下取值，失败也不断脚本
+ver="${ver:-}"                            # 兜底：取不到则空串，断言正常报 FAIL
+# ---------------- 1.0.x：--version 输出校验（SemVer）----------------
+if printf '%s' "$ver" | grep -qE '1\.0\.[0-9]+'; then
     pass=$((pass + 1))
 else
     printf 'FAIL [--version] 实际: %s\n' "$(printf '%s' "$ver" | norm)"

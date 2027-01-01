@@ -281,55 +281,7 @@ static Node *peel_base_minus_one(Node *base, const char *var) {
 }
 
 /* h 是否趋于 0：次数<0 即趋于 0；系数含 var 时退回递归符号求解 */
-/* h 是否趋于 0（var→±inf）：认 1/var^n、常数 0、次数<0 的多项式；
- * 判不出时用 poly / 递归符号求解兜底 */
-static int tends_to_zero(Node *h, const char *var, int sign) {
-    if (!h) return 0;
-    /* 形如 1/var^n、c/var^n（c 常数）：∞ 处必趋于 0 */
-    if (h->type == N_POW && h->pow.base->type == N_SYM
-        && strcmp(h->pow.base->name, var) == 0) return 1;
-    if (h->type == N_MUL) {
-        int negpow = 0, rest = 0;
-        for (int i = 0; i < h->list.n; i++) {
-            Node *a = h->list.args[i];
-            if (a->type == N_POW && a->pow.base->type == N_SYM
-                && strcmp(a->pow.base->name, var) == 0
-                && a->pow.exp->type == N_INT && a->pow.exp->i < 0) negpow = 1;
-            else if (!contains_var(a, var)) {}
-            else rest++;
-        }
-        if (negpow && rest == 0) return 1;
-    }
-    if (node_is_zero(h)) return 1;
-    Poly *p = poly_from_expr(h, var);
-    if (p && !poly_has_var(p, var)) {
-        int deg = p->degree;
-        poly_free(p);
-        return deg < 0 ? 1 : 0;
-    }
-    if (p) poly_free(p);
-    Node *r = limit_symbolic(h, var, sign, NULL);
-    if (r) { int z = is_zero_node(r); node_free(r); return z; }
-    return 0;
-}
 
-/* g 是否趋于 ±inf：返回 +1 / -1 / 0 */
-static int tends_to_inf(Node *g, const char *var, int sign) {
-    /* 底数含 var 的幂（如 2^x、x^x）：∞ 处必发散，符号按底数正负定，
-     * 不再递归求极限，避免 limit_at_infinity → 1^∞ → tends_to_inf 死循环 */
-    if (g && g->type == N_POW && contains_var(g->pow.base, var)
-        && !contains_var(g->pow.exp, var)) {
-        Node *b = g->pow.base;
-        if (b->type == N_SYM && strcmp(b->name, "e") == 0) return sign;
-        /* 负底数整数幂会奇偶震荡，严格说不算趋于 ±inf；
-         * 但作为「发散、非 1^∞」的判据这里统一按发散处理返回 sign。
-         * （原 const_sign 分支为不可达死代码，已移除） */
-        return sign;   /* 含 var 的正底数，如 x、x+1、x^2 */
-    }
-    Node *r = limit_symbolic(g, var, sign, NULL);
-    if (r) { int i = inf_sign(r); node_free(r); return i; }
-    return 0;
-}
 
 /* 1^∞ 型：expr 为 N_POW。成功返回精确节点，否则 NULL。
  * lim f^g = exp(lim (f-1)·g)，f = 1+h，直接对 h·g 求极限。 */

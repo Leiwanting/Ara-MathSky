@@ -10,3 +10,11 @@ ara_debug
 # 编辑器 / 系统
 .DS_Store
 *.swp
+*.zip
+*.7z
+*.tar.gz
+*.o
+*.d
+*.debug.o
+ara
+ara_debug

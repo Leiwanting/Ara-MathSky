@@ -36,7 +36,7 @@
 #include "error.h"
 
 #include "cleanup.h"
-#define VERSION_STRING "Ara-MathSky 1.0.0 衡"
+#define VERSION_STRING "Ara-MathSky 1.0.1 衡"
 
 #define MAX_INPUT_LEN     65536
 #define SUM_MAX_ITER      100000ULL
