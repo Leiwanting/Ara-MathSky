@@ -262,8 +262,8 @@ fi
 
 
 # ---------------------------------------------------------------- 命令行选项
-ver=$(run_bin --version)
-if printf '%s' "$ver" | grep -qF 'v2.5'; then
+ver=$(run_bin --version)  # 1.0.0 起走 SemVer
+if printf '%s' "$ver" | grep -qF '1.0.0'; then
     pass=$((pass + 1))
 else
     printf 'FAIL [--version] 实际: %s\n' "$(printf '%s' "$ver" | norm)"
