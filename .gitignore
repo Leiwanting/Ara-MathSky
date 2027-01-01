@@ -1,0 +1,12 @@
+# 编译产物
+ara
+ara_debug
+*.o
+*.d
+*.debug.o
+*.debug.d
+*.so
+*.a
+# 编辑器 / 系统
+.DS_Store
+*.swp

@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gcc-full:
+    name: gcc (build + tests + ASan/UBSan/LSan)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GMP / MPFR headers
+        run: sudo apt-get update && sudo apt-get install -y libgmp-dev libmpfr-dev
+      - name: Build
+        run: make CC=gcc
+      - name: Regression suite
+        run: make test CC=gcc
+      - name: Sanitizer build
+        run: make debug CC=gcc
+      - name: Sanitizer regression (error paths included)
+        run: make test-asan CC=gcc
+
+  clang-build:
+    name: clang (build + tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install GMP / MPFR headers
+        run: sudo apt-get update && sudo apt-get install -y libgmp-dev libmpfr-dev
+      - name: Build
+        run: make CC=clang
+      - name: Regression suite
+        run: make test CC=clang
