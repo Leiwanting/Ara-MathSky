@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* number.h - 有理数类型与运算（GMP 后端） */
 #ifndef NUMBER_H
 #define NUMBER_H

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* trig.c - 三角恒等式显式变换（v2.3）
  *
  * 与默认化简器分开：和差化积、降幂是否「更简」取决于用途，

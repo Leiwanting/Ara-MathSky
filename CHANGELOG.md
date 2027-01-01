@@ -31,6 +31,11 @@ from here on it strictly follows [SemVer 2.0.0](https://semver.org/).
 Codename policy is unchanged: a codename changes only on a MAJOR bump,
 so the 1.x.y line keeps 衡.
 
+
+- **License change**: replaced the custom AOL-1.0 with **GNU AGPL-3.0-only**
+  (SPDX `AGPL-3.0-only`) across the Ara Sky trilogy; AOL-1.0 is deprecated.
+  Note section 13: network interaction counts as conveying.
+
 ### Added
 - `simplify` is wired into the main dispatch table and can be called
   directly. `simplify(sin(pi-x))` → `sin(x)`, `simplify(x+x)` → `2x`.

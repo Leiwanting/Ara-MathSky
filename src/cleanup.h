@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* cleanup.h - 一轮计算的统一回收
  *
  * 错误用 longjmp 恢复，栈上局部指针会失效。为此所有节点、临时 GMP/MPFR

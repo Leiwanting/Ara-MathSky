@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* nonlinear.h - 非线性方程组的代入消元求解（v2.2） */
 #ifndef NONLINEAR_H
 #define NONLINEAR_H

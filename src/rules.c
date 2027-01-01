@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* rules.c - 函数化简规则 */
 #include <limits.h>
 #include <stdlib.h>

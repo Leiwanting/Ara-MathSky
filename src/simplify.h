@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* simplify.h - 化简器接口 */
 #ifndef SIMPLIFY_H
 #define SIMPLIFY_H

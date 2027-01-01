@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* sum.h - 符号求和闭式（v2.2） */
 #ifndef SUM_H
 #define SUM_H

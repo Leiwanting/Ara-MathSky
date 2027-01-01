@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* poly.c - 多项式运算 */
 #include <stdlib.h>
 #include <string.h>

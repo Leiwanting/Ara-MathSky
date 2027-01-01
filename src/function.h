@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* function.h - 函数对象 */
 #ifndef FUNCTION_H
 #define FUNCTION_H

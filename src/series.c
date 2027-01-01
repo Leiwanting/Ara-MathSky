@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* series.c - 泰勒级数展开
  *
  *   f(x) ≈ Σ_{n=0}^{order} f^(n)(a) / n! * (x - a)^n

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* partial.c - 部分分式分解（v2.4：支持重因子）
  *
  * 旧版用留数法 P(r_i)/∏_{j≠i}(r_i-r_j)，遇到重根时分母为 0，

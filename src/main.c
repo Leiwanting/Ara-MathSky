@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* main.c - 入口：解析 → 代入 → 化简 → 打印 */
 #define _GNU_SOURCE
 #include <stdio.h>

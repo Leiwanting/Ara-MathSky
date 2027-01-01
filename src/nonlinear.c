@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* nonlinear.c - 非线性方程组的代入消元（v2.2）
  *
  * 思路：v2.1 的 solve_system 把 diff(F_i, v_j) 直接塞进线性方程组，

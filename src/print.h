@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* print.h - 打印器：树 → 数学记号 / LaTeX */
 #ifndef PRINT_H
 #define PRINT_H

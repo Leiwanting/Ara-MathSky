@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* limit.h - 符号极限（v2.3） */
 #ifndef LIMIT_H
 #define LIMIT_H

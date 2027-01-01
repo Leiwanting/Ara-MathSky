@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* param.h - 参数方程求导 */
 #ifndef PARAM_H
 #define PARAM_H

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* implicit.c - 隐函数求导 */
 #include <stdio.h>
 #include <stdlib.h>

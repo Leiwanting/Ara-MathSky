@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* node.c - 节点的构造与释放 */
 #include <stdlib.h>
 #include <string.h>

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* lexer.h - 词法分析接口 */
 #ifndef LEXER_H
 #define LEXER_H

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* solve.h - 方程求解 */
 #ifndef SOLVE_H
 #define SOLVE_H

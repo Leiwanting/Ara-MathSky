@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* cleanup.c - 一轮计算的统一回收
  *
  * 错误用 longjmp 恢复，中间栈帧会失效。为此分三类资源处理：

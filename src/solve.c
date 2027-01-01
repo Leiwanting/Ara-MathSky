@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* solve.c - 方程求解 */
 #include <stdlib.h>
 #include <string.h>

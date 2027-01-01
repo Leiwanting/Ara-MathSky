@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* integrate.h - 积分 */
 #ifndef INTEGRATE_H
 #define INTEGRATE_H

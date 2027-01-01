@@ -574,7 +574,7 @@ ASan 会指出具体行号。
 ara-mathsky/
 ├── build.sh                一键编译 / 启动
 ├── Makefile
-├── LICENSE                  AOL-1.0 许可全文
+├── LICENSE                  AGPL-3.0-only 许可全文
 ├── README.md
 ├── README_zh_CN.md
 ├── CHANGELOG.md
@@ -760,28 +760,36 @@ AMS 成熟之后，物理和化学跟上。都是 `Ara-` 前缀，`-Sky` 后缀�
 
 ## 许可
 
-**Ara Open License 1.0（AOL-1.0）**
+**GNU AGPL-3.0-only（GNU Affero General Public License v3.0，仅第 3 版）**
+
+本项目以 GNU AGPL 第 3 版授权，不接受"或更新版本"（SPDX: `AGPL-3.0-only`）。
 
 ```
 Copyright (c) 2026 Laevatain
 
-允许任何人：
-  - 自由使用本软件
-  - 自由修改
-  - 自由分发（原版或修改版）
-  - 用于商业或非商业目的
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, version 3.
 
-唯一要求：
-  - 保留原始版权声明和本许可
-  - 修改版本必须明确标注
-  - 分发时附带本许可
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
 
-本软件按「原样」提供，不附带任何担保。
-作者不对使用本软件造成的任何损失负责。
-
-Ara Sky 三部曲（Ara-MathSky、Ara-PhysicSky、Ara-ChemistrySky）
-采用同一许可。
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
 ```
+
+要点（不构成法律意见，以 LICENSE 全文为准）：
+
+- 可自由使用、修改、分发，含商业用途；
+- **网络交互即分发**：若你把修改后的本程序运行为他人可通过网络访问的服务，
+  必须向这些用户提供**对应源码**（AGPL 第 13 条，这是它区别于 GPL 的关键）；
+- 修改版须标注改动、整体仍以 AGPL-3.0 授权，不得转为闭源；
+- 保留版权声明与许可全文；不附带任何担保。
+
+Ara Sky 三部曲（Ara-MathSky、Ara-PhysicSky、Ara-ChemistrySky）采用同一许可。
+旧版曾使用的 AOL-1.0 已废弃，统一改为 AGPL-3.0-only。
 
 ---
 

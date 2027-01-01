@@ -1,8 +1,5 @@
 name: CI
 
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
-
 on:
   push:
   pull_request:
@@ -14,10 +11,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Use Node 24 (avoid Node 20 deprecation warning)
-        uses: actions/setup-node@v6
-        with:
-          node-version: 24
       - name: Install GMP / MPFR headers
         run: sudo apt-get update && sudo apt-get install -y libgmp-dev libmpfr-dev
       - name: Build

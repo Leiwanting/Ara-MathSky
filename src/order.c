@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* order.c - 表达式排序 */
 #include <stdlib.h>
 #include <string.h>

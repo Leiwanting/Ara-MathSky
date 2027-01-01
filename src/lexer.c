@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* lexer.c - 词法分析实现 */
 #include <stdio.h>
 #include <stdlib.h>

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* linear.h - 线性方程组与矩阵运算 */
 #ifndef LINEAR_H
 #define LINEAR_H

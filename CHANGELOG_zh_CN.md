@@ -27,6 +27,10 @@
 [SemVer 2.0.0](https://semver.org/lang/zh-CN/)（`MAJOR.MINOR.PATCH`）。
 代号规则不变：只有 MAJOR 升级才换代号，故 1.x.y 沿用「衡」。
 
+
+- **许可变更**：由自撰的 AOL-1.0 改为 **GNU AGPL-3.0-only**（SPDX `AGPL-3.0-only`），
+  三部曲统一适用；AOL-1.0 废弃。注意 AGPL 第 13 条：网络提供服务须向用户提供对应源码。
+
 ### 新增
 - `simplify` 接入主分发表，可作为命令直接调用。
   `simplify(sin(pi-x))` → `sin(x)`，`simplify(x+x)` → `2x`。

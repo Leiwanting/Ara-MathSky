@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* limit.c - 符号极限（v2.3）
  *
  * 取代 v2.2 及以前纯数值采样的 limit：

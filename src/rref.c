@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* rref.c - 行最简形 */
 #include <stdio.h>
 #include <stdlib.h>

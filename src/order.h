@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* order.h - 表达式排序 */
 #ifndef ORDER_H
 #define ORDER_H

@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* poly.h - 多项式运算 */
 #ifndef POLY_H
 #define POLY_H

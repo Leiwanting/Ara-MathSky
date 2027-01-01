@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* linear.c - 线性方程组与矩阵运算 */
 #include <stdio.h>
 #include <stdlib.h>

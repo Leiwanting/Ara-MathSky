@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* function.c - 函数对象实现 */
 #include <stdlib.h>
 #include <string.h>

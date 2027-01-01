@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* det.h - 行列式 */
 #ifndef DET_H
 #define DET_H

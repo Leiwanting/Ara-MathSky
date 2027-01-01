@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* det.c - 行列式（n≤4 拉普拉斯展开，n>4 高斯消元 O(n³)） */
 #include <stdio.h>
 #include <stdlib.h>

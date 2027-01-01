@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* print.c - 打印器（普通模式 / LaTeX 模式） */
 #include <stdio.h>
 #include <stdlib.h>

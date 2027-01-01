@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* diff.h - 求导 */
 #ifndef DIFF_H
 #define DIFF_H

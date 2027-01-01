@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* env.c - 变量环境实现 */
 #include <stdlib.h>
 #include <string.h>

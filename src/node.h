@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* node.h - 表达式树节点定义 */
 #ifndef NODE_H
 #define NODE_H

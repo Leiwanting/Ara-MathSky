@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* trig.h - 三角恒等式显式变换（v2.3） */
 #ifndef TRIG_H
 #define TRIG_H

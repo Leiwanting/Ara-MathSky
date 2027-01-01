@@ -580,7 +580,7 @@ ASan points at the exact line.
 ara-mathsky/
 ├── build.sh                one-step build / run
 ├── Makefile
-├── LICENSE                  AOL-1.0 license text
+├── LICENSE                  AGPL-3.0-only license text
 ├── README.md
 ├── README_zh_CN.md
 ├── CHANGELOG.md
@@ -790,28 +790,38 @@ Each layer builds on the one below.
 
 ## License
 
-**Ara Open License 1.0 (AOL-1.0)**
+**GNU AGPL-3.0-only** (GNU Affero General Public License v3.0, only version 3)
+
+Licensed under the GNU AGPL v3, *not* "or later" (SPDX: `AGPL-3.0-only`).
 
 ```
 Copyright (c) 2026 Laevatain
 
-Permission is granted to anyone to:
-  - use this software freely
-  - modify it freely
-  - redistribute it (original or modified)
-  - use it for commercial or non-commercial purposes
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, version 3.
 
-The only requirements:
-  - keep the original copyright notice and this license
-  - mark modified versions clearly
-  - ship this license with any redistribution
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
 
-This software is provided "as is", without warranty of any kind.
-The author is not liable for any damage arising from its use.
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+```
+
+Key points (not legal advice; the LICENSE text governs):
+
+- Free to use, modify and redistribute, including for commercial purposes;
+- **Network interaction counts as conveying**: if you run a modified build
+  as a service others can reach over a network, you must offer them the
+  Corresponding Source (AGPL section 13 - the key difference from the GPL);
+- Modified versions must be marked as changed and stay under AGPL-3.0;
+- Keep the copyright notice and full license text; no warranty.
 
 The whole Ara Sky trilogy (Ara-MathSky, Ara-PhysicSky, Ara-ChemistrySky)
-uses this same license.
-```
+uses this same license. The earlier AOL-1.0 is deprecated and replaced by
+AGPL-3.0-only.
 
 ---
 

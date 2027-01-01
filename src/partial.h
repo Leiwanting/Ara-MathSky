@@ -1,3 +1,5 @@
+/* SPDX-License-Identifier: AGPL-3.0-only */
+/* Copyright (c) 2026 Laevatain */
 /* partial.h - 部分分式分解 */
 #ifndef PARTIAL_H
 #define PARTIAL_H
