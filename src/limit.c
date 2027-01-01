@@ -289,13 +289,13 @@ static int tends_to_zero(Node *h, const char *var, int sign) {
     if (h->type == N_POW && h->pow.base->type == N_SYM
         && strcmp(h->pow.base->name, var) == 0) return 1;
     if (h->type == N_MUL) {
-        int negpow = 0, consts = 0, rest = 0;
+        int negpow = 0, rest = 0;
         for (int i = 0; i < h->list.n; i++) {
             Node *a = h->list.args[i];
             if (a->type == N_POW && a->pow.base->type == N_SYM
                 && strcmp(a->pow.base->name, var) == 0
                 && a->pow.exp->type == N_INT && a->pow.exp->i < 0) negpow = 1;
-            else if (!contains_var(a, var)) consts++;
+            else if (!contains_var(a, var)) {}
             else rest++;
         }
         if (negpow && rest == 0) return 1;
